@@ -8,11 +8,12 @@ ProcForge shows profession and trait effects in a segmented ground arc, boons in
 
 ## Install
 
-1. Install Nexus and Reffect and verify both are working. These dependencies are separate. ArcDPS is optional for supplemental combat events.
+1. Install Nexus and [download Reffect](https://github.com/Zerthox/gw2-reffect/releases/latest) if you don’t already have it. Place `reffect.dll` in `Guild Wars 2\addons\`. ArcDPS is optional for supplemental combat events.
 2. Close Guild Wars 2. Back up any previous ProcForge DLL, ProcForge settings and ProcForge Reffect packs.
-3. Extract the testing ZIP. Merge its addons folder into the game folder beside Gw2-64.exe. The DLL should be at addons/ProcForge.dll and the 77 JSON files at addons/reffect/packs/ProcForge *.json. Keep other add-ons intact.
-4. Launch the game and enable ProcForge in Nexus. Keep the ProcForge packs enabled in Reffect at their supplied positions. Allow time for Nexus to fetch icons on first use.
-5. Enter a map with your character's feet visible. Open Nexus > ProcForge and check the detected specialization and pack status. Try each preview independently. A successful preview checks drawing only. Activate an effect and confirm live detection separately.
+3. Extract `ProcForge.dll` from the ZIP’s `addons` folder directly into your `Guild Wars 2\addons\` folder.
+4. Extract the 77 JSON files from the ZIP’s `addons\reffect\packs\` folder into `Guild Wars 2\addons\reffect\packs\`. Keep other packs intact.
+5. Launch the game and enable ProcForge in Nexus. Keep the ProcForge packs enabled in Reffect at their supplied positions. Allow time for Nexus to fetch icons on first use.
+6. Enter a map with your character's feet visible. Open Nexus > ProcForge and check the detected specialization and pack status. Try each preview independently. A successful preview checks drawing only. Activate an effect and confirm live detection separately.
 
 ## What to test
 
