@@ -33,6 +33,8 @@ ProcForge is designed strictly as a visual overlay for existing in-game combat i
 
 The project focuses on visual clarity, accessibility, customization, and quality-of-life improvements.
 
+[▶ Watch the ProcForge demo](./Clip%20from%20Dec%2022%2C%2010_51%20PM.mp4)
+
 **ProcForge changes how existing information is displayed, not what information is available to the player.**
 
 Development is undertaken with respect for ArenaNet's Terms of Service and third-party application policies. Should any functionality be identified as conflicting with these policies, it will be reviewed and adjusted accordingly.
