@@ -1,0 +1,33 @@
+# ProcForge v1.0.2 · TESTING
+
+**Experimental Guild Wars 2 add-on for Windows x64.** Expect occasional missed effects, timing gaps and layout issues. This build needs live testing across professions and camera angles.
+
+ProcForge shows profession and trait effects in a segmented ground arc, boons in floating shards and conditions in a ground aura. It uses game icons, automatic specialization profiles and Reffect indicators.
+
+[Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.0.2-testing/ProcForge-v1.0.2-TESTING.zip) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
+
+## Install
+
+1. Install Nexus and Reffect and verify both are working. These dependencies are separate. ArcDPS is optional for supplemental combat events.
+2. Close Guild Wars 2. Back up any previous ProcForge DLL, ProcForge settings and ProcForge Reffect packs.
+3. Extract the testing ZIP. Merge its addons folder into the game folder beside Gw2-64.exe. The DLL should be at addons/ProcForge.dll and the 77 JSON files at addons/reffect/packs/ProcForge *.json. Keep other add-ons intact.
+4. Launch the game and enable ProcForge in Nexus. Keep the ProcForge packs enabled in Reffect at their supplied positions. Allow time for Nexus to fetch icons on first use.
+5. Enter a map with your character's feet visible. Open Nexus > ProcForge and check the detected specialization and pack status. Try each preview independently. A successful preview checks drawing only. Activate an effect and confirm live detection separately.
+
+## What to test
+
+- Under Proc icons, compare Follow arc, Side columns and Lower rows. Toggle Show proc names or Initials only. Switch specializations and check that your preferences return.
+- In Boon shards and condition aura > Shard settings, enable Shard expiry meter. The bar shortens with reported duration and turns amber below 40% and red below 20%. Missing duration data leaves the bar hidden. Stack counts are independent.
+- Try Preview shards, Preview conditions and Preview procs. Use Stop preview to return early. F7 toggles Inspect by default.
+- Check for duplicate procs, unexpected gaps, overlaps and delayed activations. Test several camera angles. The overlay cannot detect terrain or character depth.
+
+## Feedback and removal
+
+For bug reports include the build number, profession, specialization, effect, steps, expected and observed behavior. Mention whether preview works and include a cropped screenshot if useful. Remove account information, chat and API keys.
+
+To uninstall, close the game and remove ProcForge.dll and only the supplied ProcForge JSON files. Keep addons/ProcForge to retain preferences or restore your backup.
+
+This community project is unaffiliated with ArenaNet. Game artwork belongs to its respective owners. See the included third-party notices.
+
+
+
