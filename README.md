@@ -4,6 +4,11 @@
 
 ProcForge shows profession and trait effects in a segmented ground arc, boons in floating shards and conditions in a ground aura. It uses game icons, automatic specialization profiles and Reffect indicators.
 
+<img width="866" height="467" alt="Screenshot 2026-12-23 102214" src="https://github.com/user-attachments/assets/f13bf4df-eab4-416a-9188-d02fb7d85f9b" />
+<img width="846" height="311" alt="Screenshot 2026-12-23 102026" src="https://github.com/user-attachments/assets/79771303-dd69-472c-911d-6b35dd100eb7" />
+
+
+
 [Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.0.2-testing/ProcForge-v1.0.2-TESTING.zip) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
 
 ## Install
