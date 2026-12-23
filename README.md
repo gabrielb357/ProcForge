@@ -15,6 +15,25 @@ ProcForge shows profession and trait effects in a segmented ground arc, boons in
 5. Launch the game and enable ProcForge in Nexus. Keep the ProcForge packs enabled in Reffect at their supplied positions. Allow time for Nexus to fetch icons on first use.
 6. Enter a map with your character's feet visible. Open Nexus > ProcForge and check the detected specialization and pack status. Try each preview independently. A successful preview checks drawing only. Activate an effect and confirm live detection separately.
 
+## ArenaNet Policy & Third-Party Addon Compliance
+
+ProcForge is designed strictly as a visual overlay for existing in-game combat information. Its purpose is to provide alternative, customizable visual representations of boons, conditions, profession effects, and skill procs that are already displayed within Guild Wars 2's native user interface.
+
+**ProcForge is not designed to:**
+- Access or expose hidden combat information.
+- Automate gameplay, skill activation, or player inputs.
+- Modify game mechanics or combat behavior.
+- Circumvent intended gameplay restrictions.
+- Provide information that would otherwise be unavailable to the player.
+
+The project focuses on visual clarity, accessibility, customization, and quality-of-life improvements.
+
+**ProcForge changes how existing information is displayed, not what information is available to the player.**
+
+Development is undertaken with respect for ArenaNet's Terms of Service and third-party application policies. Should any functionality be identified as conflicting with these policies, it will be reviewed and adjusted accordingly.
+
+ProcForge is an unofficial community-developed addon and is not affiliated with, endorsed by, or officially approved by ArenaNet.
+
 ## What to test
 
 - Under Proc icons, compare Follow arc, Side columns and Lower rows. Toggle Show proc names or Initials only. Switch specializations and check that your preferences return.
