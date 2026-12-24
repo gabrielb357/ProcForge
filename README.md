@@ -1,4 +1,4 @@
-# ProcForge v1.3.0 · TESTING
+# ProcForge v1.3.1 · TESTING
 
 **Experimental Guild Wars 2 add-on for Windows x64.** Expect occasional missed effects, timing gaps and layout issues. This build needs live testing across professions and camera angles.
 
@@ -9,7 +9,17 @@ ProcForge shows profession and trait effects in a segmented ground arc, boons in
 
 
 
-[Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.3.0-testing/ProcForge-v1.3.0-TESTING.zip) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
+[Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.3.1/ProcForge-v1.3.1-TESTING.zip) · [Standalone DLL](https://github.com/gabrielb357/ProcForge/releases/download/v1.3.1/ProcForge.dll) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
+
+## Automatic DLL updates
+
+Starting with v1.3.1, Nexus checks this repository for newer ProcForge DLLs when it loads the add-on. Keep updates enabled and allow pre-releases for ProcForge in Nexus to receive testing builds.
+
+- **First install** — Use the testing ZIP for the DLL, 77 Reffect packs and setup guide.
+- **Upgrading from v1.3.0** — Close the game and replace `Guild Wars 2\addons\ProcForge.dll` once with the standalone DLL. Earlier versions cannot fetch this update automatically.
+- **Future updates** — Nexus updates the DLL only. If a release changes Reffect packs, follow its instructions to update those separately.
+
+[How Nexus checks GitHub releases](https://raidcore.gg/gw2/guides/tools/nexus/addon-development/addon-definition)
 
 ## Install
 
