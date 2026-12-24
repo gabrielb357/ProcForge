@@ -1,15 +1,15 @@
-# ProcForge v1.0.2 · TESTING
+# ProcForge v1.3.0 · TESTING
 
 **Experimental Guild Wars 2 add-on for Windows x64.** Expect occasional missed effects, timing gaps and layout issues. This build needs live testing across professions and camera angles.
 
-ProcForge shows profession and trait effects in a segmented ground arc, boons in floating shards and conditions in a ground aura. It uses game icons, automatic specialization profiles and Reffect indicators.
+ProcForge shows profession and trait effects in a segmented ground arc, boons in floating shards and conditions in a ground aura. It uses white boon symbols and game icons, automatic specialization profiles and Reffect indicators.
 
 <img width="866" height="467" alt="Screenshot 2026-12-23 102214" src="https://github.com/user-attachments/assets/f13bf4df-eab4-416a-9188-d02fb7d85f9b" />
 <img width="846" height="311" alt="Screenshot 2026-12-23 102026" src="https://github.com/user-attachments/assets/79771303-dd69-472c-911d-6b35dd100eb7" />
 
 
 
-[Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.0.2-testing/ProcForge-v1.0.2-TESTING.zip) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
+[Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.3.0-testing/ProcForge-v1.3.0-TESTING.zip) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
 
 ## Install
 
@@ -39,10 +39,32 @@ Development is undertaken with respect for ArenaNet's Terms of Service and third
 
 ProcForge is an unofficial community-developed addon and is not affiliated with, endorsed by, or officially approved by ArenaNet.
 
+## Boon completion in v1.3.0
+
+Open **Nexus → ProcForge → Boon completion**. Choose Resonance Halo, Constellation, Profession Sigil or Off. Automatic follows your profession. Select a specific sigil to override it.
+
+| Profession | Original star pattern |
+| --- | --- |
+| Guardian | Winged shield |
+| Warrior | Crossed swords |
+| Engineer | Gear |
+| Ranger | Paw |
+| Thief | Twin daggers |
+| Elementalist | Four diamonds |
+| Mesmer | Butterfly |
+| Necromancer | Skull |
+| Revenant | Mist portals |
+
+Choose a placement around the shard groups, beneath or behind the character, above the shoulders or around the proc arc. These are camera projections. Behind character cannot use game depth to hide lines behind the character model.
+
+**Legendary activation** sends light from visible required shards toward the forming pattern. Choose a separate eight-second preview for the halo, constellation, sigil or repeating activation. Pick at least one required boon to enable previews.
+
+Live effects require Floating boon shards and all selected boons at once. All 12 are selected by default. Hidden boons can count. Use visible shards copies the current shard selection. Global effect preferences include brightness, motion speed, pulse and an optional custom color.
+
 ## What to test
 
 - Under Proc icons, compare Follow arc, Side columns and Lower rows. Toggle Show proc names or Initials only. Switch specializations and check that your preferences return.
-- In Boon shards and condition aura > Shard settings, enable Shard expiry meter. The bar shortens with reported duration and turns amber below 40% and red below 20%. Missing duration data leaves the bar hidden. Stack counts are independent.
+- In Boon shards and condition aura > Shard settings, toggle Show expiry bar above shards. The bar shortens with reported duration and turns amber below 40% and red below 20%. Missing duration data leaves the bar hidden. Stack counts are independent.
 - Try Preview shards, Preview conditions and Preview procs. Use Stop preview to return early. F7 toggles Inspect by default.
 - Check for duplicate procs, unexpected gaps, overlaps and delayed activations. Test several camera angles. The overlay cannot detect terrain or character depth.
 
