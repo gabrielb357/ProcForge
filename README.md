@@ -1,4 +1,4 @@
-# ProcForge v1.3.1 · TESTING
+# ProcForge v1.4.0 · TESTING
 
 **Experimental Guild Wars 2 add-on for Windows x64.** Expect occasional missed effects, timing gaps and layout issues. This build needs live testing across professions and camera angles.
 
@@ -9,7 +9,7 @@ ProcForge shows profession and trait effects in a segmented ground arc, boons in
 
 
 
-[Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.3.1/ProcForge-v1.3.1-TESTING.zip) · [Standalone DLL](https://github.com/gabrielb357/ProcForge/releases/download/v1.3.1/ProcForge.dll) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
+[Download the testing build](https://github.com/gabrielb357/ProcForge/releases/download/v1.4.0/ProcForge-v1.4.0-TESTING.zip) · [Standalone DLL](https://github.com/gabrielb357/ProcForge/releases/download/v1.4.0/ProcForge.dll) · [Report an issue](https://github.com/gabrielb357/ProcForge/issues)
 
 ## Automatic DLL updates
 
@@ -49,7 +49,17 @@ Development is undertaken with respect for ArenaNet's Terms of Service and third
 
 ProcForge is an unofficial community-developed addon and is not affiliated with, endorsed by, or officially approved by ArenaNet.
 
-## Boon completion in v1.3.0
+## Per-proc arc settings
+
+In **Nexus → ProcForge**, find the proc under your current specialization and expand its name. Choose **Arc preset**. Classic preserves existing settings. Minimalist, Tactical and Runic are particle-free. Legendary adds animated effects. Choose Custom or edit any non-Classic preset to save a custom design for just this proc on this specialization.
+
+- **Arc indicators** controls the active band, stack divisions, runes, thickness, numbers, expiry, recharge, maximum stacks, ready signals and inactive segments. Tactical combines stack segments with an outer duration strip and inner recharge strip.
+- **Particle design** offers sparks, embers, crystals, wisps, streaks and stars. Choose rising, falling, swirling, orbiting, inward or outward motion. Adjust size, lifetime, spread, trails, height, intensity, density, speed and glow. Choose proc, profession, custom or gradient colors. Configure stack scaling, expiry behavior and activation bursts, ripples or flashes. Set Emission to Off for no particles.
+- **Previews** simulate a full proc or isolate particles, stacks, expiry or recharge for six seconds. Disabled channels stay hidden. For live use, keep the corresponding specialization indicators enabled. Numeric recharge uses a percentage for live data and a ~ prefix for optional estimated seconds. Large stack caps use grouped divisions. Inactive traces need a previously observed activation.
+
+Boon completion effects and previews now stay around visible shard groups. Previous placement choices are ignored. The shard renderer and base arc projection are unchanged.
+
+## Boon completion
 
 Open **Nexus → ProcForge → Boon completion**. Choose Resonance Halo, Constellation, Profession Sigil or Off. Automatic follows your profession. Select a specific sigil to override it.
 
@@ -65,7 +75,7 @@ Open **Nexus → ProcForge → Boon completion**. Choose Resonance Halo, Constel
 | Necromancer | Skull |
 | Revenant | Mist portals |
 
-Choose a placement around the shard groups, beneath or behind the character, above the shoulders or around the proc arc. These are camera projections. Behind character cannot use game depth to hide lines behind the character model.
+Halo, sigil and constellation effects stay with the visible boon shards.
 
 **Legendary activation** sends light from visible required shards toward the forming pattern. Choose a separate eight-second preview for the halo, constellation, sigil or repeating activation. Pick at least one required boon to enable previews.
 
