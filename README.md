@@ -4,6 +4,10 @@
 
 ProcForge shows profession and trait effects in a segmented ground arc, boons in floating shards and conditions in a ground aura. It uses white boon symbols and game icons, automatic specialization profiles and Reffect indicators.
 
+<img width="654" height="450" alt="ClipfromDec229_55PM-ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/b38966a9-23f3-4ec1-a07d-4d2ab8f40081" />
+
+
+
 <img width="866" height="467" alt="Screenshot 2026-12-23 102214" src="https://github.com/user-attachments/assets/f13bf4df-eab4-416a-9188-d02fb7d85f9b" />
 <img width="846" height="311" alt="Screenshot 2026-12-23 102026" src="https://github.com/user-attachments/assets/79771303-dd69-472c-911d-6b35dd100eb7" />
 
